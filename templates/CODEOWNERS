@@ -1,0 +1,5 @@
+# Copy to .github/CODEOWNERS, enter your team and enable "Require review from Code Owners".
+**/*Contract.java          @your-org/domain-team
+**/*ContractTest.java      @your-org/domain-team
+**/src/test/contracts/     @your-org/domain-team
+**/AGENTS.md               @your-org/domain-team

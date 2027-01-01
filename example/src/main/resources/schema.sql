@@ -1,0 +1,5 @@
+CREATE TABLE account (name VARCHAR(20) PRIMARY KEY, balance BIGINT NOT NULL);
+INSERT INTO account VALUES ('A', 100), ('B', 50), ('C', 0);
+CREATE TABLE booking (id BIGINT AUTO_INCREMENT PRIMARY KEY, room VARCHAR(20) NOT NULL, arrival DATE NOT NULL, departure DATE NOT NULL);
+CREATE TABLE audit_log (id BIGINT AUTO_INCREMENT PRIMARY KEY, text VARCHAR(200) NOT NULL);
+INSERT INTO booking (room, arrival, departure) VALUES ('Berlin', '2026-03-10', '2026-03-15'), ('Berlin', '2026-03-20', '2026-03-22');
